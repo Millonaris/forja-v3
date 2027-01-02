@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Pantorrilla de la pierna de atrás en tensión ligera con el talón apoyado</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 131 H196" stroke="#A6CDC6" stroke-width="2.4"/>
+    <path d="M161 13 V130" stroke="#86B4AD" stroke-width="4"/>
+    <path d="M103 80 L132 95 L126 125" stroke="#AD6647" stroke-width="10"/>
+    <path d="M126 126 H143" stroke="#243E46" stroke-width="8"/>
+    <path d="M103 79 L118 87" stroke="#1D333D" stroke-width="19"/>
+    <path d="M119 39 L143 46 L157 34 L157 25" stroke="#AD6647" stroke-width="7"/>
+    <path d="M97 78 L69 101 L41 124" stroke="#DC976C" stroke-width="11"/>
+    <path d="M40 126 H57" stroke="#14373A" stroke-width="8"/>
+    <path d="M103 75 L82 91" stroke="#243E46" stroke-width="21"/>
+    <path d="M85 72 Q99 56 103 42 Q107 24 119 30 Q132 35 121 53 L108 83 Z" fill="#087673"/>
+    <g transform="translate(122 21) rotate(17) scale(0.92)">
+  <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+  <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+  <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+</g>
+    <path d="M112 38 L134 60 L157 49 L157 40" stroke="#DC976C" stroke-width="8"/>
+    <path d="M112 38 L122 48" stroke="#0D5658" stroke-width="13"/>
+    <path d="M41 87 V110 M34 103 L41 110 L48 103" stroke="#CC471D" stroke-width="3.3"/>
+    <path d="M36 132 H58" stroke="#CC471D" stroke-width="3"/>
+  </g>
+</svg>

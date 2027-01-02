@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Figura de cuatro, tobillo sobre el muslo contrario con las manos detrás de la pierna de apoyo</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="9" y="124" width="202" height="5" rx="2" fill="#A6CDC6"/><rect x="13" y="114" width="39" height="10" rx="3" fill="#9EB4A9"/>
+    <path d="M113 108 L119 55 L169 66" stroke="#AD6647" stroke-width="13"/>
+    <path d="M168 66 L176 52" stroke="#243E46" stroke-width="9"/>
+    <path d="M111 108 L115 83" stroke="#1D333D" stroke-width="22"/>
+    <path d="M60 100 L86 78 L122 74" stroke="#AD6647" stroke-width="8"/>
+    <g transform="translate(32 102) rotate(-77) scale(1.08)">
+  <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+  <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+  <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+</g><path d="M43 106 Q48 90 69 94 L110 98 L110 120 L60 120 Q46 120 43 106Z" fill="#087673"/>
+    <path d="M112 108 L156 86 L116 65" stroke="#DC976C" stroke-width="13"/>
+    <path d="M117 65 L104 69" stroke="#14373A" stroke-width="9"/>
+    <path d="M107 108 L131 99" stroke="#243E46" stroke-width="23"/>
+    <path d="M59 106 L88 96 L123 80" stroke="#DC976C" stroke-width="9"/>
+    <path d="M57 106 L71 102" stroke="#0D5658" stroke-width="14"/>
+    <path d="M133 39 Q115 30 95 43 M99 33 L94 44 L105 46" stroke="#CC471D" stroke-width="3.3"/>
+  </g>
+</svg>

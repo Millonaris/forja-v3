@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Elevación de una rodilla con ambas manos sobre una encimera</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 131 H196" stroke="#A6CDC6" stroke-width="2.4"/>
+    <path d="M124 55 H185 M179 55 V130 M155 55 V130" stroke="#86B4AD" stroke-width="4"/>
+    <path d="M94 72 L95 98 L91 124" stroke="#AD6647" stroke-width="10"/>
+    <path d="M89 126 H104" stroke="#243E46" stroke-width="8"/>
+    <path d="M94 70 L95 89" stroke="#1D333D" stroke-width="20"/>
+    <path d="M101 33 L120 44 L142 50" stroke="#AD6647" stroke-width="7"/>
+    <path d="M99 77 L130 77 L130 104" stroke="#DC976C" stroke-width="11"/>
+    <path d="M130 105 L144 105" stroke="#14373A" stroke-width="8"/>
+    <path d="M95 71 Q93 77 113 77" stroke="#243E46" stroke-width="21"/>
+    <path d="M84 70 q4 -17 0 -27 q-3 -17 12 -17 q13 0 11 19 l-1 25 Z" fill="#087673"/>
+    <g transform="translate(97 18) rotate(0) scale(0.92)">
+  <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+  <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+  <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+</g>
+    <path d="M91 35 L110 52 L131 51" stroke="#DC976C" stroke-width="8"/>
+    <path d="M91 35 L101 44" stroke="#0D5658" stroke-width="13"/>
+    <path d="M113 111 Q118 104 118 92 M111 98 L118 91 L124 99" stroke="#CC471D" stroke-width="3.3"/>
+  </g>
+</svg>

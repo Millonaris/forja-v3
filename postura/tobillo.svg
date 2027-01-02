@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Rodilla delantera hacia la pared con el pie plano y el talón apoyado</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 131 H196" stroke="#A6CDC6" stroke-width="2.4"/>
+    <path d="M161 13 V130" stroke="#86B4AD" stroke-width="4"/>
+    <path d="M100 78 L72 98 L42 125" stroke="#AD6647" stroke-width="10"/>
+    <path d="M41 126 H56" stroke="#243E46" stroke-width="8"/>
+    <path d="M100 77 L85 90" stroke="#1D333D" stroke-width="19"/>
+    <path d="M113 35 L139 45 L157 34 L157 26" stroke="#AD6647" stroke-width="7"/>
+    <path d="M103 81 L141 91 L128 124" stroke="#DC976C" stroke-width="11"/>
+    <path d="M126 126 H144" stroke="#14373A" stroke-width="8"/>
+    <path d="M98 77 Q97 80 119 85" stroke="#243E46" stroke-width="22"/>
+    <path d="M86 74 Q97 57 97 43 Q100 23 115 28 Q126 31 119 52 L110 81Z" fill="#087673"/>
+    <g transform="translate(115 19) rotate(10) scale(0.92)">
+  <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+  <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+  <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+</g>
+    <path d="M106 37 L133 58 L157 48 L157 39" stroke="#DC976C" stroke-width="8"/>
+    <path d="M106 37 L118 46" stroke="#0D5658" stroke-width="13"/>
+    <path d="M130 76 H153 M146 69 L153 76 L146 82" stroke="#CC471D" stroke-width="3.3"/>
+    <path d="M121 132 H146" stroke="#CC471D" stroke-width="3"/>
+  </g>
+</svg>

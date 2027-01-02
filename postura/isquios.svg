@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Rodilla elevada ligeramente flexionada y muslo sujeto por detrás</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="9" y="124" width="202" height="5" rx="2" fill="#A6CDC6"/><rect x="13" y="114" width="39" height="10" rx="3" fill="#9EB4A9"/>
+    <path d="M112 108 L149 61 L183 115" stroke="#AD6647" stroke-width="12"/>
+    <path d="M181 118 H196" stroke="#243E46" stroke-width="9"/>
+    <path d="M111 109 L128 86" stroke="#1D333D" stroke-width="21"/>
+    <path d="M61 100 L86 79 L102 73" stroke="#AD6647" stroke-width="8"/>
+    <g transform="translate(32 102) rotate(-77) scale(1.08)">
+  <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+  <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+  <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+</g><path d="M43 106 Q48 90 69 94 L110 98 L110 120 L60 120 Q46 120 43 106Z" fill="#087673"/>
+    <path d="M112 107 L102 64 L113 19" stroke="#DC976C" stroke-width="13"/>
+    <path d="M113 20 L100 14" stroke="#14373A" stroke-width="9"/>
+    <path d="M110 109 L106 90" stroke="#243E46" stroke-width="23"/>
+    <path d="M59 106 L83 94 L108 78 L111 73" stroke="#DC976C" stroke-width="9"/>
+    <path d="M58 106 L72 99" stroke="#0D5658" stroke-width="14"/>
+    <path d="M148 42 Q142 26 126 21 M136 17 L125 21 L131 31" stroke="#CC471D" stroke-width="3.3"/>
+  </g>
+</svg>

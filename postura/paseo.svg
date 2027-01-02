@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Marcha cómoda, un paso detrás del otro con los brazos sueltos</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 131 H196" stroke="#A6CDC6" stroke-width="2.4"/>
+    <path d="M107 74 L95 98 L69 116" stroke="#AD6647" stroke-width="10"/>
+    <path d="M70 116 L78 127" stroke="#243E46" stroke-width="8"/>
+    <path d="M106 71 L99 85" stroke="#1D333D" stroke-width="20"/>
+    <path d="M112 74 L131 99 L138 124" stroke="#DC976C" stroke-width="11"/>
+    <path d="M137 126 L151 126" stroke="#14373A" stroke-width="8"/>
+    <path d="M104 70 Q112 73 121 86" stroke="#243E46" stroke-width="21"/>
+    <path d="M111 37 L132 56 L150 49" stroke="#AD6647" stroke-width="8"/>
+    <path d="M111 37 L122 48" stroke="#0D5658" stroke-width="13"/>
+    <path d="M95 70 q4 -17 0 -27 q-3 -17 12 -17 q13 0 11 19 l-1 25 Z" fill="#087673"/>
+    <g transform="translate(107 18) rotate(0) scale(0.92)">
+  <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+  <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+  <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+</g>
+    <path d="M101 35 L87 56 L68 64" stroke="#DC976C" stroke-width="8"/>
+    <path d="M101 35 L94 46" stroke="#0D5658" stroke-width="13"/>
+    <path d="M145 83 H172 M164 76 L172 83 L164 90" stroke="#CC471D" stroke-width="3.3"/>
+    <path d="M47 95 H66 M40 103 H55" stroke="#087673" stroke-width="2.4"/>
+  </g>
+</svg>
