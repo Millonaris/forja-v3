@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Rotación dorsal a cuatro apoyos con una mano en la sien y el codo hacia arriba</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="12" y="124" width="197" height="5" rx="2.5" fill="#A6CDC6"/>
+    <path d="M132 64 L121 111 L170 114" stroke="#AD6647" stroke-width="12"/>
+    <path d="M168 114 L181 116" stroke="#243E46" stroke-width="9"/>
+    <path d="M127 64 L124 87" stroke="#1D333D" stroke-width="20"/>
+    <path d="M141 66 L137 117 L186 118" stroke="#DC976C" stroke-width="13"/>
+    <path d="M183 118 L198 120" stroke="#14373A" stroke-width="9"/>
+    <path d="M134 63 Q145 66 138 88" stroke="#243E46" stroke-width="24"/>
+    <path d="M68 64 L66 93 L64 119 L49 120" stroke="#AD6647" stroke-width="9"/>
+    <path d="M67 58 L66 80" stroke="#0D5658" stroke-width="14"/>
+    <path d="M63 51 Q67 34 85 38 Q110 46 128 51 L125 75 Q110 73 97 76 Q70 84 64 67 Z" fill="#087673"/>
+    <path d="M76 45 L80 15 L47 40" stroke="#DC976C" stroke-width="9"/>
+    <path d="M75 46 L77 33" stroke="#0D5658" stroke-width="14"/>
+    <path d="M52 56 L66 56" stroke="#BC7751" stroke-width="10"/>
+    <g transform="translate(47 55) rotate(34)">
+      <path d="M-11 -3 Q-9 -12 1 -11 Q12 -10 12 0 L10 7 Q0 19 -9 7 Z" fill="#DC976C"/>
+      <path d="M-12 0 Q-16 -15 -3 -14 Q11 -17 13 -7 L12 1 L9 -5 Q-1 -8 -8 -3 L-10 2 Z" fill="#183333"/>
+      <path d="M-5 7 L-2 7" stroke="#9E573B" stroke-width="1.3"/>
+      <circle cx="-7" cy="0" r="1.1" fill="#14373A"/>
+      <circle cx="1" cy="0" r="1.1" fill="#14373A"/>
+    </g>
+    <path d="M55 34 L50 46" stroke="#DC976C" stroke-width="8"/>
+    <path d="M23 77 Q9 42 46 20 M35 18 L46 20 L43 31" stroke="#CC471D" stroke-width="3.6"/>
+  </g>
+</svg>

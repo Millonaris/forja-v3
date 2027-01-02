@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Extensión de la parte alta de la espalda sobre un rodillo, con las manos bajo la cabeza</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="7" y="115" width="206" height="5" rx="2.5" fill="#A6CDC6"/>
+    <circle cx="72" cy="97" r="18" stroke="#095354" fill="#38ABA0" stroke-width="2"/>
+    <circle cx="72" cy="97" r="9" stroke="#087673" fill="#D9F0E9" stroke-width="3"/>
+    <path d="M66 110 Q78 115 86 103" stroke="#087673" stroke-width="2"/>
+    <path d="M118 103 L149 61 Q151 57 153 64 L174 110" stroke="#AD6647" stroke-width="11"/>
+    <path d="M173 111 H188" stroke="#243E46" stroke-width="8"/>
+    <path d="M119 102 L157 65 Q159 63 161 66 L187 109" stroke="#DC976C" stroke-width="13"/>
+    <path d="M185 110 L203 110" stroke="#14373A" stroke-width="9"/>
+    <path d="M117 103 L138 84" stroke="#243E46" stroke-width="22"/>
+    <path d="M40 77 Q41 55 63 55 Q86 54 100 74 L123 87 L111 111 Q95 103 85 91 Q72 77 57 79 Z" fill="#087673"/>
+    <path d="M51 64 L66 33 L28 75" stroke="#AD6647" stroke-width="8"/>
+    <path d="M48 63 L55 49" stroke="#0D5658" stroke-width="13"/>
+    <g transform="translate(30 69) rotate(-96)">
+      <path d="M-6 7 L-6 17 L4 16 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+      <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+      <circle cx="7" cy="0" r="1.1" fill="#14373A"/>
+    </g>
+    <path d="M54 68 L48 39 L25 77" stroke="#DC976C" stroke-width="8"/>
+    <path d="M54 68 L51 57" stroke="#0D5658" stroke-width="13"/>
+    <path d="M24 77 L30 80" stroke="#DC976C" stroke-width="7"/>
+    <path d="M46 16 Q18 18 12 46 M7 36 L12 46 L22 40" stroke="#CC471D" stroke-width="3.6"/>
+  </g>
+</svg>

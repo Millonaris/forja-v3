@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Control de pie, desplazando suavemente el peso entre el talón y la parte delantera del pie</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M37 130 H183" stroke="#A6CDC6" stroke-width="2"/>
+    <path d="M99 77 L99 101 L95 123" stroke="#AD6647" stroke-width="10"/>
+    <path d="M94 125 L108 125" stroke="#243E46" stroke-width="8"/>
+    <path d="M107 74 L114 101 L110 124" stroke="#DC976C" stroke-width="11"/>
+    <path d="M109 125 L124 125" stroke="#14373A" stroke-width="8"/>
+    <path d="M105 69 L110 87" stroke="#243E46" stroke-width="20"/>
+    <path d="M103 32 L113 48 L122 73" stroke="#AD6647" stroke-width="7"/>
+    <path d="M93 70 Q96 60 92 44 Q90 26 104 26 Q118 26 116 47 L115 70 Z" fill="#087673"/>
+    <g transform="translate(104 17) scale(.93)">
+      <path d="M-6 7 L-6 15 L4 14 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+      <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+      <circle cx="7" cy="0" r="1.05" fill="#14373A"/>
+    </g>
+    <path d="M98 36 L95 57 L100 78" stroke="#DC976C" stroke-width="8"/>
+    <path d="M99 35 L97 45" stroke="#0D5658" stroke-width="13"/>
+    <path d="M82 75 H55 M63 67 L55 75 L63 83 M129 75 H156 M148 67 L156 75 L148 83" stroke="#CC471D" stroke-width="3.6"/>
+    <path d="M125 18 Q134 15 139 18 T154 18 M126 25 Q133 22 138 25 T150 25" stroke="#087673" stroke-width="2.2"/>
+  </g>
+</svg>

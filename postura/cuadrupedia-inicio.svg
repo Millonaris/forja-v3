@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 142" width="440" height="284">
+  <title>Con una mano apoyada bajo el hombro, la otra en la sien y el codo hacia el suelo</title>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="12" y="124" width="197" height="5" rx="2.5" fill="#A6CDC6"/>
+    <path d="M132 64 L121 111 L170 114" stroke="#AD6647" stroke-width="12"/>
+    <path d="M168 114 L181 116" stroke="#243E46" stroke-width="9"/>
+    <path d="M127 64 L124 87" stroke="#1D333D" stroke-width="20"/>
+    <path d="M141 66 L137 117 L186 118" stroke="#DC976C" stroke-width="13"/>
+    <path d="M183 118 L198 120" stroke="#14373A" stroke-width="9"/>
+    <path d="M134 63 Q145 66 138 88" stroke="#243E46" stroke-width="24"/>
+    <path d="M72 64 L72 93 L69 119 L55 120" stroke="#AD6647" stroke-width="9"/>
+    <path d="M71 58 L72 80" stroke="#0D5658" stroke-width="14"/>
+    <path d="M59 54 Q64 43 85 46 Q110 50 128 51 L125 75 Q110 73 97 76 Q64 84 60 68 Z" fill="#087673"/>
+    <g transform="translate(42 60) rotate(-90) scale(-1 1)">
+      <path d="M-6 7 L-6 20 L4 20 L4 10 C10 11 10 8 10 5 L13 4 L10 0 C10 -8 6 -11 -1 -11 C-10 -12 -15 -3 -9 5 Z" fill="#DC976C"/>
+      <path d="M-6 9 C-15 2 -15 -5 -9 -10 C-4 -14 1 -11 6 -13 C9 -14 13 -11 10 -7 C7 -4 3 -6 0 -5 L-1 0 C-5 -3 -7 2 -4 4 Z" fill="#183333"/>
+      <circle cx="7" cy="0" r="1.15" fill="#14373A"/>
+    </g>
+    <path d="M65 62 L50 91 L43 56" stroke="#DC976C" stroke-width="9"/>
+    <path d="M66 60 L60 72" stroke="#0D5658" stroke-width="14"/>
+  </g>
+</svg>
